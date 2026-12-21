@@ -1,0 +1,25 @@
+{
+  "name": "inventory-tracker",
+  "version": "1.0.0",
+  "description": "A CLI tool for managing product inventory in a JSON file",
+  "type": "module",
+  "main": "src/cli.js",
+  "bin": {
+    "inventory-tracker": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "inventory",
+    "cli",
+    "json",
+    "stock"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}
