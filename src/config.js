@@ -1,7 +1,7 @@
 import path from 'path';
 import os from 'os';
 
-export var DEFAULT_FILE = './inventory.json';
+export const DEFAULT_FILE = './inventory.json';
 export var DEFAULT_THRESHOLD = 10;
 export var DEFAULT_CURRENCY = '$';
 export var DEFAULT_FORMAT = 'table';
