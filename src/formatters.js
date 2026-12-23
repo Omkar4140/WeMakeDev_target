@@ -164,7 +164,7 @@ export function formatSummaryText(summary) {
   if (summary.categories && Object.keys(summary.categories).length > 0) {
     lines.push('');
     lines.push('By Category:');
-    var keys = Object.keys(summary.categories).sort();
+    var keys = Object.keys(summary.categories).sort((a, b) => a.localeCompare(b));
     for (var i = 0; i < keys.length; i++) {
       var cat = keys[i];
       var info = summary.categories[cat];
