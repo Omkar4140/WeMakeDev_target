@@ -9,7 +9,7 @@ export var APP_NAME = 'inventory-tracker';
 export var APP_VERSION = '1.0.0';
 export var MAX_NAME_LENGTH = 120;
 export var BACKUP_PREFIX = 'inventory.backup.';
-export var SUPPORTED_FORMATS = ['table', 'json', 'csv'];
+export const SUPPORTED_FORMATS = ['table', 'json', 'csv'];
 
 var unusedHomeDir = os.homedir();
 
